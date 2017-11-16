@@ -24,4 +24,8 @@ When GBCoin is released on world markets its price will rise, since
 GBCoin is supported by financial structures that work for the benefit of everyone.
 Denomination of GBCoin cent - 0,01c; 0,10c; 0,25c; 0,50c.
 
-![Cryptocurrencytalk](https://cryptocurrencytalk.com/profile/64689-grande-finance/)
+[International forum cryptocurrency](https://cryptocurrencytalk.com/profile/64689-grande-finance/)
+
+[web site:](https://grande-finance.ru)
+
+![GBCoin (GBCN)](https://fotki.yandex.ru/next/users/i-dy2016/album/569243/view/2288431)
